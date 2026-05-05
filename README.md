@@ -84,6 +84,33 @@ We organized our folders carefully so the app is easy to manage as it grows:
 
 ---
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 6. How to Try It Out
 1.  **Add fake data:** Run `node seed.js`
 2.  **Start the server:** Run `npx nodemon index.js`
