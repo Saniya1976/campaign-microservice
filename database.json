@@ -1,0 +1,31 @@
+{
+  "campaigns": [
+    {
+      "id": 1,
+      "external_campaign_id": "C-001",
+      "name": "Diwali Blast",
+      "status": "active",
+      "metadata": "{\"discount\":\"50%\"}",
+      "contact_group_id": 1,
+      "created_at": "2026-05-05T03:50:41.606Z"
+    },
+    {
+      "id": 2,
+      "external_campaign_id": "C-002",
+      "name": "Winter Sale",
+      "status": "active",
+      "metadata": "{\"discount\":\"20%\"}",
+      "contact_group_id": 2,
+      "created_at": "2026-05-05T03:50:43.638Z"
+    },
+    {
+      "id": 3,
+      "external_campaign_id": "C-003",
+      "name": "Summer Deal",
+      "status": "paused",
+      "metadata": "{\"discount\":\"10%\"}",
+      "contact_group_id": 1,
+      "created_at": "2026-05-05T03:50:45.672Z"
+    }
+  ]
+}

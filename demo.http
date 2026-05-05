@@ -1,0 +1,23 @@
+### 1. Health Check
+GET http://localhost:5001/
+
+### 2. Sync Campaigns (If you want to test the sync endpoint)
+POST http://localhost:5001/campaign/sync
+
+### 3. Check Active Campaign for User 123 (MAIN DEMO)
+GET http://localhost:5001/campaign/active?userId=123
+
+### 4. Create a Manual Campaign
+POST http://localhost:5001/campaign
+Content-Type: application/json
+
+{
+  "name": "Summer Flash Sale",
+  "status": "active",
+  "metadata": {
+    "message": "Use code SUMMER10",
+    "bg_color": "yellow"
+  },
+  "contact_group_id": 1,
+  "external_campaign_id": 999
+}
